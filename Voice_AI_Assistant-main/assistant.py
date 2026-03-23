@@ -1,4 +1,4 @@
-from openai import OpenAI
+from openai import OpenAI 
 from config import OPENAI_API_KEY, MODEL_NAME, TEMPERATURE
 
 class VoiceAssistant:
